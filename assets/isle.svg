@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <linearGradient id="sea" x1=".3" y1="0" x2=".7" y2="1"><stop stop-color="#239280"/><stop offset="1" stop-color="#095d50"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#edfff8"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe0a1"/><stop offset="1" stop-color="#ff9d51"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" rx="222" fill="url(#sea)"/>
+<circle cx="512" cy="287" r="98" fill="url(#sun)"/>
+<path fill="url(#paper)" d="M165 328Q344 338 492 465V823Q341 705 165 700ZM859 328Q680 338 532 465V823Q683 705 859 700Z"/>
+<path fill="#a3d5c4" d="M165 567L286 472L492 669V824Q341 705 165 700ZM532 624L657 498L736 571L859 452V700Q683 705 532 824Z"/>
+<path fill="#54b3a0" d="M165 615L269 552L492 749V824Q341 705 165 700ZM532 716L707 564L755 603L859 518V700Q683 705 532 824Z"/>
+<path fill="#fffefa" d="M165 625Q345 640 492 774V824Q341 705 165 700ZM859 625Q679 640 532 774V824Q683 705 859 700Z"/></svg>
